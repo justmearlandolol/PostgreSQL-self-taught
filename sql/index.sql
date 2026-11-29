@@ -1,0 +1,35 @@
+DROP TABLE IF EXISTS CUSTOMER;
+
+CREATE TABLE CUSTOMER (
+    CustomerID INTEGER PRIMARY KEY,
+    CustomerName CHAR(30),
+    StreetAddr CHAR(30),
+    City CHAR(25),
+    States CHAR(2),
+    PostalCode CHAR(10),
+    ContactName CHAR(30)
+);
+
+CREATE TABLE MECHANIC (
+EmployeeID INTEGER PRIMARY KEY,
+FirstName CHAR(15),
+LastName CHAR(20),
+StreetAddr CHAR(30),
+City CHAR(25),
+States CHAR (2),
+PostalCode CHAR (10),
+JobTitle CHAR (30)
+);
+
+INSERT INTO MECHANIC VALUES
+(1, 'Andi', 'Saputra', 'Jl. Kenanga 10', 'Jakarta', 'JK', '10220', 'Senior Mechanic'),
+(2, 'Rudi', 'Hartono', 'Jl. Melati 7', 'Bandung', 'JB', '40115', 'Technician');
+
+SELECT * FROM MECHANIC;
+
+INSERT INTO CUSTOMER VALUES
+(1, 'Budi', 'Jl. Merdeka 1', 'Jakarta', 'JK', '10110', 'Siti'),
+(2, 'Diddy', 'Jl. IB Gede No 5', 'Jakarta', 'JK', '40111', 'Epstein'),
+(3, 'Bobby Fischer', 'Maple St 3', 'Alberta', 'CA', '27850', 'Charlsen Magnus');
+
+SELECT * FROM CUSTOMER;
