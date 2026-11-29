@@ -1,3 +1,7 @@
+--- SQL Syntax explaination is in explaination.md
+
+DROP TABLE IF EXISTS CUSTOMER;
+DROP TABLE IF EXISTS MECHANIC;
 DROP TABLE IF EXISTS CUSTOMER;
 
 CREATE TABLE CUSTOMER (
@@ -33,3 +37,16 @@ INSERT INTO CUSTOMER VALUES
 (3, 'Bobby Fischer', 'Maple St 3', 'Alberta', 'CA', '27850', 'Charlsen Magnus');
 
 SELECT * FROM CUSTOMER;
+
+CREATE Table CERTIFICATION (
+    CertificationNo INTEGER PRIMARY KEY,
+    CertName CHAR(30),
+    Expires DATE
+);
+
+INSERT INTO CERTIFICATION VALUES
+(1, 'ASE', '2025-12-31'),
+(2, 'ASE', '2025-12-31'),
+(3, 'ASE', '2025-12-31');
+
+SELECT * FROM CERTIFICATION;
