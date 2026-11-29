@@ -1,8 +1,9 @@
 --- SQL Syntax explaination is in explaination.md
-
-DROP TABLE IF EXISTS CUSTOMER;
+DROP TABLE IF EXISTS CERTIFICATION;
 DROP TABLE IF EXISTS MECHANIC;
 DROP TABLE IF EXISTS CUSTOMER;
+DROP TABLE IF EXISTS PEOPLE;
+DROP TABLE IF EXISTS PEOPLE CASCADE;
 
 CREATE TABLE CUSTOMER (
     CustomerID INTEGER PRIMARY KEY,
@@ -24,6 +25,25 @@ States CHAR (2),
 PostalCode CHAR (10),
 JobTitle CHAR (30)
 );
+
+CREATE TABLE PEOPLE (
+    personid INTEGER PRIMARY KEY,
+    firstname CHAR(15),
+    lastname CHAR(20),
+    streetaddr CHAR(30),
+    city CHAR(25),
+    states CHAR (2),
+    postalcode CHAR (10)
+);
+INSERT INTO PEOPLE VALUES
+(1, 'Andi', 'Saputra', 'Jl. Kenanga 10', 'JAKARTA', 'JK', '10220'),
+(2, 'Rudi', 'Hartono', 'Jl. Melati 7', 'BDN', 'JB', '40115'),
+(3, 'Budi', NULL, 'Jl. Merdeka 1', 'JAKARTA', 'JK', '10110'),
+(4, 'Diddy', NULL, 'Jl. IB Gede No 5', 'JAKARTA', 'JK', '40111'),
+(5, 'Bobby', 'Fischer', 'Maple St 3', 'ALBERTA', 'CA', '27850');
+ALTER TABLE certification
+  ADD COLUMN person_id integer
+  REFERENCES people(personid);
 
 INSERT INTO MECHANIC VALUES
 (1, 'Andi', 'Saputra', 'Jl. Kenanga 10', 'Jakarta', 'JK', '10220', 'Senior Mechanic'),
