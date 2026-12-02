@@ -17,3 +17,5 @@ SELECT * FROM CUSTOMER; = Ambil dan nampilin data
 - SELECT = Pilih/Ambil
 - * = semua kolom
 - FROM CUSTOMER = dari tabel CUSTOMER
+
+- IM MAKING A SERIES DAY 1 TO 100 SQL PROJECTS
