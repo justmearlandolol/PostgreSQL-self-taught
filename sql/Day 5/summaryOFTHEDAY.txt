@@ -1,0 +1,22 @@
+what i learn for foreign key
+--- FOREIGN KEY dipakai untuk menghubungkan satu tabel dengan tabel lain
+--- SQL QUERY CODE SNIPPET
+↓
+""""
+ SELECT 
+    p.parent_id,
+    p.parent_name,
+    c.child_id,
+    c.child_name,
+    c.child_date
+FROM PARENT p
+LEFT JOIN CHILD c ON p.parent_id = c.parent_id 
+ORDER BY p.parent_id, c.child_id;
+""''
+↑
+
+-- that query will list every parent along with all of their children. (termasuk parents yang belum ada children yet.)
+-- LEFT JOIN = memaksa database untuk nampilin semua bari darii tabel kiri (PARENT) walaupun gak punya pasangan di tabel kanan (child)
+-- ON = memberitahu database kolom mana yang menjadi pencocokan dari kedua tabel nya.
+
+-- little info, p. and c. is only for table alias (panggilan/singkatan untuk tabel parent)
