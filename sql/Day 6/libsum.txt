@@ -1,0 +1,9 @@
+what i learn for today:
+- query for every pinjaman (sedikit susah sih tadi)
+- to not get already exist relation table, i will use IF NOT EXIST (exmp: CREATE TABLE IF NOT EXISTS members)
+- i also learn CHECK return dates :
+(  CHECK (due_date >= loan_date),
+   CHECK (return_date IS NULL OR return_date >= loan_date)
+)
+
+pretty much thats it, thx for reading my stupid notes.
